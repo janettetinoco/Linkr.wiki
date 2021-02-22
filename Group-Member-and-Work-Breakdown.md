@@ -9,6 +9,9 @@
 * Set up auth
 * Create Logo
 
+
+# MVP's
+
 ## Profile
 * create, update, read, delete
 * displays relevant information about the user
