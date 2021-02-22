@@ -1,7 +1,7 @@
-* Frontend Lead - Jonathan Diaz
-* Backend Lead - Alexey Sergeev
-* Frontend/Backend Flex - Michael Noble
-* Team Lead - Janette Tinoco
+* Frontend Lead - [Jonathan Diaz](https://github.com/KingApe714)
+* Backend Lead - [Alexey Sergeev](https://github.com/alexeysergeev-cm)
+* Frontend/Backend Flex - [Michael Noble](https://github.com/makonobo)
+* Team Lead - [Janette Tinoco](https://github.com/janettetinoco)
 
 ## Setup
 * Create wireframes, component planning, sample state
