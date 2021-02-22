@@ -23,4 +23,4 @@
 * swipe right: creates a wish to connect
 * swipe left: blocks user from future suggestions
 
-##Bonus: Chat
+## Bonus: Chat
