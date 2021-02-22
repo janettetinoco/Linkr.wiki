@@ -1,1 +1,1 @@
-This is a professional geo-social networking application that allows users to connect without having the overwhelming
+This is a professional geo-social networking application that allows users to connect in a simplified manner. Users will be given suggested users to connect with given an option to swipe right if they are interested or swipe left if they are not. Users can further their connection once both users show an interest in connecting and it will allow users to see more information about their new connection, such as professional networking sites and portfolios.
